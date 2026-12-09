@@ -1,14 +1,14 @@
 cask "traverse" do
-  version "0.6.0,154"
+  version "0.6.1,158"
 
   on_arm do
-    sha256 "6a81d2c416d5dac149612dab6fd28725c0960c10a06e058f51e12ed02d2da03a"
-    url "https://respawn-studios.com/products/traverse/direct-updates/archives/6a81d2c416d5dac149612dab6fd28725c0960c10a06e058f51e12ed02d2da03a.dmg"
+    sha256 "8a8f4afd7a8fe11daa1bf885cbf1eca9d9316448487f2c7a25f6ada234a44981"
+    url "https://respawn-studios.com/products/traverse/direct-updates/archives/8a8f4afd7a8fe11daa1bf885cbf1eca9d9316448487f2c7a25f6ada234a44981.dmg"
   end
 
   on_intel do
-    sha256 "790e3bc072dce040daa1b2170ca30a26442c31b2cce67f3329d8b481a7fd8891"
-    url "https://respawn-studios.com/products/traverse/direct-updates-intel/archives/790e3bc072dce040daa1b2170ca30a26442c31b2cce67f3329d8b481a7fd8891.dmg"
+    sha256 "a1e9991766868ff1edfad32c77a05740732ebac1ec91fc668f72c611775ebd67"
+    url "https://respawn-studios.com/products/traverse/direct-updates-intel/archives/a1e9991766868ff1edfad32c77a05740732ebac1ec91fc668f72c611775ebd67.dmg"
   end
 
   name "Traverse"
